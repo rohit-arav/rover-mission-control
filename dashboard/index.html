@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mission Control V1</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Mission Control Dashboard</h1>
+
+      <section class="status-grid">
+        <div class="card"><h3>Vehicle</h3><p id="vehicle_id">-</p></div>
+        <div class="card"><h3>Overall Status</h3><p id="overall_status">-</p></div>
+        <div class="card"><h3>Mode</h3><p id="mode">-</p></div>
+        <div class="card"><h3>Behavior State</h3><p id="behavior_state">-</p></div>
+        <div class="card"><h3>Risk Score</h3><p id="risk_score">-</p></div>
+        <div class="card"><h3>Battery %</h3><p id="battery_percent">-</p></div>
+        <div class="card"><h3>Battery V</h3><p id="battery_voltage">-</p></div>
+        <div class="card"><h3>CPU Temp C</h3><p id="cpu_temp_c">-</p></div>
+        <div class="card"><h3>Motor Temp C</h3><p id="motor_temp_c">-</p></div>
+        <div class="card"><h3>Signal dB</h3><p id="signal_strength_db">-</p></div>
+        <div class="card"><h3>Latency ms</h3><p id="latency_ms">-</p></div>
+      </section>
+
+      <section class="status-grid">
+        <div class="card"><h3>Battery Risk</h3><p id="battery_risk">-</p></div>
+        <div class="card"><h3>Thermal Risk</h3><p id="thermal_risk">-</p></div>
+        <div class="card"><h3>Signal Risk</h3><p id="signal_risk">-</p></div>
+        <div class="card"><h3>Context Risk</h3><p id="context_risk">-</p></div>
+      </section>
+
+      <section>
+        <h2>Active Alerts</h2>
+        <p class="section-subtitle">Current mission conditions requiring operator attention</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Type</th>
+              <th>Severity</th>
+              <th>Message</th>
+              <th>Last Triggered</th>
+            </tr>
+          </thead>
+          <tbody id="alerts_body"></tbody>
+        </table>
+      </section>
+
+      <section>
+        <h2>Recent Alert History</h2>
+        <p class="section-subtitle">Recently triggered and resolved validation alerts</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Type</th>
+              <th>Severity</th>
+              <th>First Triggered</th>
+              <th>Last Triggered</th>
+              <th>Resolved At</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="alerts_history_body"></tbody>
+        </table>
+      </section>
+
+      <section>
+        <h2>Behavior Timeline</h2>
+        <p class="section-subtitle">Recent rover operating behavior and risk evolution</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Time</th>
+              <th>Seq</th>
+              <th>Mode</th>
+              <th>Behavior</th>
+              <th>Risk</th>
+            </tr>
+          </thead>
+          <tbody id="behavior_trace_body"></tbody>
+        </table>
+      </section>
+
+      <section>
+        <h2>Recent Anomalies</h2>
+        <p class="section-subtitle">Statistically unusual telemetry patterns from rolling analysis</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Detected</th>
+              <th>Type</th>
+              <th>Severity</th>
+              <th>Score</th>
+              <th>Seq</th>
+              <th>Message</th>
+            </tr>
+          </thead>
+          <tbody id="anomalies_body"></tbody>
+        </table>
+      </section>
+
+      <section>
+        <h2>Recent Telemetry</h2>
+        <p class="section-subtitle">Latest telemetry packets (newest first)</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Time</th>
+              <th>Seq</th>
+              <th>Mode</th>
+              <th>Behavior</th>
+              <th>Risk</th>
+              <th>Battery %</th>
+              <th>Motor C</th>
+              <th>Signal dB</th>
+              <th>Speed m/s</th>
+            </tr>
+          </thead>
+          <tbody id="telemetry_body"></tbody>
+        </table>
+      </section>
+    </main>
+    <script src="./app.js"></script>
+  </body>
+</html>
