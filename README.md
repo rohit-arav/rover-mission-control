@@ -121,3 +121,19 @@ Open `http://127.0.0.1:8080`.
 source .venv/bin/activate
 pytest
 ```
+
+## Safe Push Check
+
+Use the helper script before pushing to avoid publishing from the wrong GitHub account.
+
+```bash
+./scripts/safe-push.sh rohit-arav
+```
+
+It verifies:
+
+- current `gh` authenticated user
+- `origin` remote owner
+- current branch target
+
+If owner/account do not match, it stops with fix instructions instead of pushing.
