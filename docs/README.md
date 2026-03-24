@@ -13,7 +13,7 @@ Real-time rover telemetry monitoring with alerts, anomaly detection, and adaptiv
 ### 1. Status and Active Alerts
 
 <p align="center">
-  <img src="media/demo1.gif" />
+  <img src="media/demo3.gif" />
 </p>
 
 ---
@@ -26,10 +26,10 @@ Real-time rover telemetry monitoring with alerts, anomaly detection, and adaptiv
 
 ---
 
-### 3. Behavior Timeline and Risk Evolution
+### 3. Behavior Timeline
 
 <p align="center">
-  <img src="media/demo3.gif" />
+  <img src="media/demo1.gif" />
 </p>
 
 ---
