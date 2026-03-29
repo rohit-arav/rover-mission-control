@@ -87,21 +87,6 @@ Tables show:
 - Anomaly events  
 - Recent telemetry packets  
 
----
-
-## Demo Scenarios
-
-The simulator injects fault conditions to demonstrate system behavior.
-
-- Motor overheating  
-- Low battery reserve protection  
-- Weak signal  
-- Late packet detection  
-- Out-of-order packet detection  
-- Timestamp rollback detection  
-- Risk score spike anomaly  
-
-These scenarios trigger alerts and anomaly events visible in the dashboard.
 
 ---
 
